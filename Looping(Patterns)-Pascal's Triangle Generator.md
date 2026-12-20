@@ -28,8 +28,21 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 
 ## 🧪 Program
 Add Code Here
+'''
+from math import factorial
 
+n = int(input("Enter number of rows: "))
+
+for i in range(n):
+    print(" " * (n - i - 1), end="")
+    for k in range(i + 1):
+        c = factorial(i) // (factorial(k) * factorial(i - k))
+        print(c, end=" ")
+    print()
+'''
 ## Sample Output
+<img width="287" height="200" alt="image" src="https://github.com/user-attachments/assets/a76e4067-5819-459f-ac98-e7d924696fc4" />
 
 ## Result
 
+Thus, the Python program to print Pascal's Triangle using the combination formula was executed successfully.
