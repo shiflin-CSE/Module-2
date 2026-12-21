@@ -15,6 +15,7 @@ a = 16
 print(bin(a))
 '''
 ## Output
-0b10000
+<img width="240" height="72" alt="Screenshot 2026-12-21 224443" src="https://github.com/user-attachments/assets/46e01ac5-a537-4149-acd0-0d1d19da995c" />
+
 ## Result
 Thus, the Python program to convert a decimal number to binary using the bin() function was executed successfully.
