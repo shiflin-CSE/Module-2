@@ -21,9 +21,8 @@ b = int(input("Enter second number: "))
 result(a, b)
 '''
 ## Output
-Enter first number: 17
-Enter second number: 5
-2
+<img width="345" height="120" alt="Screenshot 2026-12-21 224613" src="https://github.com/user-attachments/assets/c8c0a177-6641-432c-9524-ddc23ca2369b" />
+
 ## Result
 
 Thus, the Python program to find the modulo of two numbers using a function was executed successfully.
