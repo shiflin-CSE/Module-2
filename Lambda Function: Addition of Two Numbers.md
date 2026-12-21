@@ -18,9 +18,8 @@ f = lambda a, b: a + b
 print(f(a, b))
 '''
 ## Output
-Enter first number: 5
-Enter second number: 3
-8
+<img width="307" height="140" alt="Screenshot 2026-12-21 224746" src="https://github.com/user-attachments/assets/8ec34b0e-809c-404f-9fc5-10b80552f4d5" />
+
 ## Result
 
 Thus, the Python program to add two numbers using a lambda function was executed successfully.
